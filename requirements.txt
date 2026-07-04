@@ -1,0 +1,9 @@
+streamlit
+xgboost
+shap
+scikit-learn
+pandas
+joblib
+anthropic
+pdfplumber
+numpy

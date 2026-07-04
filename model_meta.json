@@ -1,0 +1,44 @@
+{
+  "features": [
+    "Qualifying_Income",
+    "Income_Stability_Score",
+    "Credit_Score",
+    "DTI_Ratio_%",
+    "Down_Payment_%",
+    "Post_Close_Reserves_Months",
+    "Fraud_Risk_Score"
+  ],
+  "fraud_deny_threshold": 50.0,
+  "test_r2": 0.9955,
+  "test_mae_pd_points": 0.066,
+  "decision_agreement": 0.8724,
+  "n_train": 3750,
+  "n_test": 1250,
+  "learned_importance_pct": {
+    "Qualifying_Income": 26.7,
+    "Income_Stability_Score": 7.3,
+    "Credit_Score": 40.2,
+    "DTI_Ratio_%": 15.7,
+    "Down_Payment_%": 3.5,
+    "Post_Close_Reserves_Months": 2.1,
+    "Fraud_Risk_Score": 4.6
+  },
+  "stated_weights_pct": {
+    "Qualifying_Income": 25,
+    "Income_Stability_Score": 15,
+    "Credit_Score": 20,
+    "DTI_Ratio_%": 15,
+    "Down_Payment_%": 10,
+    "Post_Close_Reserves_Months": 8,
+    "Fraud_Risk_Score": 7
+  },
+  "healthy_baseline": {
+    "Qualifying_Income": 75500.0,
+    "Income_Stability_Score": 79.03,
+    "Credit_Score": 661.0,
+    "DTI_Ratio_%": 35.22,
+    "Down_Payment_%": 14.5,
+    "Post_Close_Reserves_Months": 6.5,
+    "Fraud_Risk_Score": 85.55
+  }
+}
